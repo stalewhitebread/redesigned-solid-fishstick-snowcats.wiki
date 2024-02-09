@@ -12,6 +12,7 @@ Personally I believe that installing through their main website is the easiest a
 Once it's done, the best way to find out if you installed it correctly is to use the command 'node -v' in cmd.
 ![image_2024-02-09_150322830](https://github.com/stalewhitebread/redesigned-solid-fishstick-snowcats/assets/111912670/9137a97d-eb7a-4578-9419-e3247564dd4b)
 ![image_2024-02-09_150333524](https://github.com/stalewhitebread/redesigned-solid-fishstick-snowcats/assets/111912670/5974f69b-2050-4894-ad5b-24a89fe57e8f)
+
 Once node.js is installed, it only takes a few lines of code to start hosting your own page.
 With the following lines of test code saved in the .js format, the user can display a text html message of their choice, from theport of their choosing. Once in the proper directory with your test code, the "node" command can be called in terminal to start hosting.
 ![image_2024-02-09_150402348](https://github.com/stalewhitebread/redesigned-solid-fishstick-snowcats/assets/111912670/00c75689-668e-4435-84dc-7e29b7716de5)
